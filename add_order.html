@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>Add Order</h1>
+<form method="post" class="form">
+  <label>Order Date<input type="date" name="order_date" required></label>
+  <label>Order Time<input type="time" name="order_time" required></label>
+  <label>Dish Name<input type="text" name="dish_name" placeholder="Example: Chicken Biryani" required></label>
+  <label>Quantity<input type="number" name="quantity" min="1" value="1" required></label>
+  <button class="btn" type="submit">Save Order</button>
+</form>
+{% endblock %}

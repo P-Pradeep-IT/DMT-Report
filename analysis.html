@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>Peak Time and Popular Dish Analysis</h1>
+<div class="highlight">{{ peak_text }}</div>
+<h2>Analysis by Time Period</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Time Period</th><th>Number of Order Records</th><th>Total Quantity</th></tr></thead>
+<tbody>{% for r in period_rows %}<tr><td>{{ r.period }}</td><td>{{ r.orders }}</td><td>{{ r.quantity }}</td></tr>{% else %}<tr><td colspan="3">No data available.</td></tr>{% endfor %}</tbody>
+</table></div>
+<h2>Popular Dishes</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Dish Name</th><th>Order Records</th><th>Total Quantity</th></tr></thead>
+<tbody>{% for r in dish_rows %}<tr><td>{{ r.dish_name }}</td><td>{{ r.order_count }}</td><td>{{ r.total_quantity }}</td></tr>{% else %}<tr><td colspan="3">No data available.</td></tr>{% endfor %}</tbody>
+</table></div>
+<h2>Hourly Order Count</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Hour</th><th>Number of Orders</th></tr></thead>
+<tbody>{% for r in hourly_rows %}<tr><td>{{ "%02d:00"|format(r.hour) }}</td><td>{{ r.orders }}</td></tr>{% else %}<tr><td colspan="2">No data available.</td></tr>{% endfor %}</tbody>
+</table></div>
+<p class="note">Morning: 05:00–11:59 | Afternoon: 12:00–16:59 | Evening: 17:00–20:59 | Night: 21:00–04:59.</p>
+{% endblock %}

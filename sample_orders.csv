@@ -1,0 +1,24 @@
+order_date,order_time,dish_name,quantity
+2026-10-01,08:30,Idli,2
+2026-10-01,09:15,Dosa,1
+2026-10-01,12:10,Veg Meals,2
+2026-10-01,12:35,Chicken Biryani,3
+2026-10-01,13:05,Veg Meals,1
+2026-10-01,13:25,Chicken Biryani,2
+2026-10-01,18:15,Parotta,2
+2026-10-01,19:00,Chicken Biryani,2
+2026-10-01,19:20,Fried Rice,1
+2026-10-02,08:45,Pongal,2
+2026-10-02,12:00,Chicken Biryani,4
+2026-10-02,12:40,Veg Meals,2
+2026-10-02,13:15,Fried Rice,2
+2026-10-02,17:50,Puffs,3
+2026-10-02,18:30,Parotta,2
+2026-10-02,19:10,Chicken Biryani,3
+2026-10-03,09:00,Dosa,2
+2026-10-03,11:55,Chicken Biryani,2
+2026-10-03,12:25,Veg Meals,3
+2026-10-03,13:10,Chicken Biryani,2
+2026-10-03,18:05,Fried Rice,2
+2026-10-03,19:30,Parotta,3
+2026-10-03,20:00,Chicken Biryani,1

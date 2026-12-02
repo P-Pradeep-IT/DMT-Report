@@ -1,0 +1,38 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; background: #f4f5f7; color: #222; }
+.top { background: #20242a; color: white; padding: 18px 5%; }
+.brand { font-size: 20px; font-weight: bold; margin-bottom: 14px; }
+nav { display: flex; flex-wrap: wrap; gap: 18px; }
+nav a { color: white; text-decoration: none; font-size: 14px; }
+nav a:hover { text-decoration: underline; }
+.container { max-width: 1120px; margin: 28px auto; padding: 0 18px; min-height: 70vh; }
+h1 { margin-bottom: 8px; }
+h2 { margin-top: 30px; }
+.intro { color: #555; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 15px; margin: 24px 0; }
+.card, .chart, .highlight { background: white; border: 1px solid #ddd; border-radius: 8px; padding: 18px; }
+.card span { display: block; color: #666; font-size: 14px; }
+.card strong { display: block; font-size: 23px; margin-top: 10px; }
+.highlight { margin: 16px 0; }
+.charts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.chart img { width: 100%; height: auto; }
+.chart h3 { margin-top: 0; }
+.wide { grid-column: 1 / -1; }
+.actions { display: flex; flex-wrap: wrap; gap: 10px; margin: 20px 0; }
+.btn { display: inline-block; border: 0; border-radius: 5px; background: #20242a; color: white; padding: 11px 16px; text-decoration: none; cursor: pointer; font-size: 14px; }
+.btn:hover { background: #3c4652; }
+.btn.secondary { background: #666; }
+.form { max-width: 520px; background: white; border: 1px solid #ddd; padding: 22px; border-radius: 8px; display: grid; gap: 15px; }
+.form label { display: grid; gap: 7px; font-weight: bold; }
+input { padding: 10px; border: 1px solid #bbb; border-radius: 4px; font: inherit; }
+.table-wrap { overflow-x: auto; background: white; border: 1px solid #ddd; border-radius: 8px; }
+table { border-collapse: collapse; width: 100%; min-width: 520px; }
+th, td { padding: 12px; border-bottom: 1px solid #e5e5e5; text-align: left; }
+th { background: #eceff2; }
+.message { padding: 12px; margin-bottom: 15px; border-radius: 5px; }
+.message.success { background: #e4f4e8; color: #205b2c; }
+.message.error { background: #fde8e8; color: #8b2222; }
+.note { color: #666; font-size: 13px; margin-top: 22px; }
+pre { background: #eee; padding: 14px; overflow-x: auto; }
+footer { text-align: center; background: #20242a; color: white; padding: 16px; font-size: 13px; }
+@media (max-width: 700px) { .charts { grid-template-columns: 1fr; } .wide { grid-column: auto; } .brand { font-size: 17px; } }

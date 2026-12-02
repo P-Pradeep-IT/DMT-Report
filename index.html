@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>Dashboard</h1>
+<p class="intro">Analyse historical food orders, identify busy ordering periods, and understand popular dishes.</p>
+<section class="cards">
+  <div class="card"><span>Total Order Records</span><strong>{{ total_orders }}</strong></div>
+  <div class="card"><span>Total Food Quantity</span><strong>{{ total_quantity }}</strong></div>
+  <div class="card"><span>Busiest Hour</span><strong>{{ peak_hour }}</strong></div>
+  <div class="card"><span>Peak Period</span><strong>{{ peak_period }}</strong></div>
+</section>
+<div class="highlight"><b>Most Popular Dish:</b> {{ popular_dish }}</div>
+<h2>Data Visualisation</h2>
+{% if charts %}
+<section class="charts">
+  <div class="chart"><h3>Orders by Hour</h3><img src="{{ url_for('static', filename=charts.hourly) }}" alt="Orders by hour chart"></div>
+  <div class="chart"><h3>Orders by Time Period</h3><img src="{{ url_for('static', filename=charts.period) }}" alt="Orders by time period chart"></div>
+  <div class="chart wide"><h3>Popular Dishes</h3><img src="{{ url_for('static', filename=charts.dishes) }}" alt="Popular dishes chart"></div>
+</section>
+{% else %}<p>No order data available yet. Add orders or upload a CSV file.</p>{% endif %}
+<div class="actions">
+  <a class="btn" href="{{ url_for('download_report') }}">Download Excel Report</a>
+  <a class="btn secondary" href="{{ url_for('reset_sample') }}" onclick="return confirm('Replace current records with sample data?')">Restore Sample Data</a>
+</div>
+<p class="note">Note: The busiest hour shown here is calculated from the available historical records. It is a data-based peak-time analysis, not a machine-learning forecast of future orders.</p>
+{% endblock %}
